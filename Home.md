@@ -24,7 +24,8 @@ Player 1 - Cursorkeys + Spacebar
 Player 2 - TODO
 
 # Install
-Download and unzip latest zipfile from here:
-[Download](https://github.com/JoystickAndCursorKeys/tankrampage/tree/main/build/distr)
+Get and unzip latest zipfile from here:
+[Download](https://github.com/JoystickAndCursorKeys/tankrampage/raw/main/build/distr/0.8/TankRampage0.8.zip)
+[Versions](https://github.com/JoystickAndCursorKeys/tankrampage/tree/main/build/distr)
 
 
