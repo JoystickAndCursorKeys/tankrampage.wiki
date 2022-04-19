@@ -19,3 +19,12 @@ Below are some links on the game:
  - In-game video - https://www.youtube.com/watch?v=Q4g6EgjwY_o
  - Manual - https://www.lemonamiga.com/games/docs.php?id=646
 
+# Controls
+Player 1 - Cursorkeys + Spacebar
+Player 2 - TODO
+
+# Install
+Download and unzip latest zipfile from here:
+[Download](https://github.com/JoystickAndCursorKeys/tankrampage/tree/main/build/distr)
+
+
