@@ -3,8 +3,8 @@ This is a game written in Blitz3D. It is a 2d top down, tank game.
 The purpose is to destroy the enemy and capture it's flag.
 It is based on the Commodore Amiga game called FirePower.
 
-<img src="https://raw.githubusercontent.com/JoystickAndCursorKeys/tankrampage/main/docs/img/title.png" alt="" width="350" height="300" />
-<img src="https://raw.githubusercontent.com/JoystickAndCursorKeys/tankrampage/main/docs/img/startlevel.png" alt="" width="350" height="300" />
+<img src="https://raw.githubusercontent.com/JoystickAndCursorKeys/tankrampage/main/docs/img/title.png" alt="" width="400" height="300" />
+<img src="https://raw.githubusercontent.com/JoystickAndCursorKeys/tankrampage/main/docs/img/startlevel.png" alt="" width="400" height="300" />
 
 Check out some footage here: https://github.com/cursorkeys/randomimages/blob/main/%20%202022-04-18%2012-19-01.mp4?raw=true
 
