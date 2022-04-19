@@ -20,12 +20,12 @@ Below are some links on the game:
  - Manual - https://www.lemonamiga.com/games/docs.php?id=646
 
 # Controls
-Player 1 - Cursorkeys + Spacebar
-Player 2 - TODO
+* Player 1 - Cursorkeys + Spacebar
+* Player 2 - TODO
 
 # Install
 Get and unzip latest zipfile from here:
-[Download](https://github.com/JoystickAndCursorKeys/tankrampage/raw/main/build/distr/0.8/TankRampage0.8.zip)
-[Versions](https://github.com/JoystickAndCursorKeys/tankrampage/tree/main/build/distr)
+* [Download](https://github.com/JoystickAndCursorKeys/tankrampage/raw/main/build/distr/0.8/TankRampage0.8.zip)
+* [Versions](https://github.com/JoystickAndCursorKeys/tankrampage/tree/main/build/distr)
 
 
