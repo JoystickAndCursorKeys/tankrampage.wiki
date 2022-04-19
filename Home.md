@@ -4,7 +4,13 @@ The purpose is to destroy the enemy and capture it's flag.
 It is based on the Commodore Amiga game called FirePower.
 
 # FirePower
+The game "FirePower" was created for the Commodore Amiga, by the company called MicroIllusions.
+It was released in 1988.  
+![](https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/Fire_Power_video_game_cover.jpg/220px-Fire_Power_video_game_cover.jpg)
+
 Below are some links on the game:
- - https://en.wikipedia.org/wiki/Fire_Power_(video_game)
- - https://www.youtube.com/watch?v=Q4g6EgjwY_o
- - 
+ - Wiki page - https://en.wikipedia.org/wiki/Fire_Power_(video_game)
+ - Description with some screenshots: https://www.mobygames.com/game/fire-power
+ - In-game video - https://www.youtube.com/watch?v=Q4g6EgjwY_o
+ - Manual - https://www.lemonamiga.com/games/docs.php?id=646
+
